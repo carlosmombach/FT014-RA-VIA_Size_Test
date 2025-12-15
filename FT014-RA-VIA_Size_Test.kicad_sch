@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "722ac509-1aaf-43c5-ad78-7bce2dac2f0c")
+	(paper "A4")
+	(title_block
+		(company "FUELTECH LTDA")
+		(comment 1 "Drawn by:")
+		(comment 2 "STENCIL FT-PN: ")
+		(comment 3 "PCB FT-PN:")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

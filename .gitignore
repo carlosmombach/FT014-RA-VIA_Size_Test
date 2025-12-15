@@ -1,0 +1,37 @@
+# KiCad temporary files and backups
+*.bck
+*.lck
+*.dcm.bck
+*.lib.bck
+*.kicad_pro.bck
+*-cache.lib
+*.bak
+*.tmp
+*.prl
+*~
+
+# KiCad project management files that are user specific or generated
+fp-info-cache
+*-rescue.dcm
+*-rescue.lib
+meta/
+
+# Output files (Gerbers, BOMs, etc)
+*.gbr
+*.drl
+*.excellon
+*.pos
+*.cmp
+*.net
+*.pdf
+*.ibi
+*.zip
+*.step
+*.stp
+new_branch.sh
+new_git_rep.sh
+scripts/
+gerbers/
+outputs/
+fabrication/
+*-backups
